@@ -1,0 +1,107 @@
+.menu-trigger {
+    position: absolute;
+    top: 40px;
+    left: 40px;
+    background: none;
+    border: none;
+    font-family: serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-bottom: 1px solid #000;
+    padding-bottom: 5px;
+    z-index: 100;
+}
+
+.bottom-branding {
+    position: absolute;
+    bottom: 40px;
+    width: 100%;
+    text-align: center;
+    z-index: 100;
+}
+
+.bottom-branding p {
+    font-size: 16px;
+    letter-spacing: 1em;
+    font-weight: 900;
+    opacity: 0.8;
+}
+
+/* SIDEBAR */
+.sidebar-nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 300px;
+    height: 100%;
+    background: white;
+    z-index: 200;
+    transform: translateX(-100%);
+    transition: transform 0.5s cubic-bezier(0.77,0.2,0.05,1.0);
+    padding: 40px;
+}
+
+.sidebar-nav.open {
+    transform: translateX(0);
+}
+
+/* تنسيق زر الإغلاق */
+.close-btn {
+    position: absolute;
+    top: 40px;
+    right: 40px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: inherit;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #333;
+    transition: opacity 0.3s ease;
+}
+
+.close-btn:hover {
+    opacity: 0.5;
+}
+
+.close-icon {
+    font-style: normal;
+    font-size: 18px;
+    font-weight: 200;
+}
+
+/* تنسيق روابط القائمة */
+.nav-links {
+    list-style: none;
+    padding: 0;
+    margin-top: 100px; /* لإعطاء مساحة تحت زر الإغلاق */
+}
+
+.nav-links li {
+    margin-bottom: 25px;
+    overflow: hidden; /* لمؤثرات الأنيميشن لاحقاً */
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #1a1a1a;
+    font-size: 2.5rem; /* حجم كبير وأنيق */
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    display: inline-block;
+}
+
+/* تأثير عند التمرير فوق الروابط */
+.nav-links a:hover {
+    transform: translateX(15px);
+    font-style: italic;
+    color: #999;
+}

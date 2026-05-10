@@ -1,0 +1,145 @@
+* { box-sizing: border-box;
+    margin: 0;
+    padding: 0; 
+}
+
+
+
+.main_container {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+.main-containner ::after {
+    content: ;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: -1;
+}
+.background-video {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: -2;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    filter: contrast(1.1) saturate(0.9) brightness(0.9); 
+    
+}
+
+.hero-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+
+.Welcome {
+    
+    margin-bottom: 20px;
+    color: rgb(253, 252, 252);
+    text-align: center;
+    margin: 0;
+    font-family: sans-serif;
+    font-size: 4rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 10px;
+    text-shadow: 0px 5px 15px ;
+    
+    
+}
+
+
+
+
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 1%;
+    color: rgb(253, 252, 252);
+    z-index: 100;
+
+}
+.word{
+    display: flex; 
+    list-style: none;
+    gap: 30px;
+    font-size: 25px;
+    text-shadow: 0px 5px 15px;
+    animation: slideDown 3s ease-out;
+
+
+}
+.navbar ul li {
+    cursor: pointer;
+    transition: 0.3s;
+}
+.navbar ul li a {
+    color: azure;
+}
+.navbar ul li ::hover {
+    color : #ffcc00;
+    transform: scale(1.1);
+}
+@keyframes slideDown {
+    0% {
+        opacity: 0;
+        transform: translate(-20px);
+    }
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 900;
+    text-shadow: 0px 5px 15px;
+    animation: slideDown 3s ease-out;
+}
+@keyframes slideDown {
+    0% {
+        opacity: 0;
+        transform: translate(-20px);
+    }
+}
+
+.cta-button {
+    background: transparent;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    box-shadow: 0px 4px 15px rgb(255, 255, 255);
+    padding: 12px 30px;font-family: 'Segoe UI', sans-serif;
+    border-radius: 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    margin-top: 25px;
+}
+.cta-button::hover {
+    background: #ffffff;
+    color: crimson;
+    border: solid #ffffff;
+}
+.cta-button a {
+    color: white;
+
+}

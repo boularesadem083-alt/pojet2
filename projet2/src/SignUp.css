@@ -1,0 +1,132 @@
+/* SignUp.css */
+
+/* خلفية المودال الشفافة تغطي الشاشة بالكامل */
+.modal-overlay {
+  position: fixed; /* يبقى ثابتاً فوق كل شيء */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* لون أسود شفاف */
+  display: flex;
+  justify-content: center; /* توسيط أفقي */
+  align-items: center; /* توسيط عمودي */
+  z-index: 1000; /* قيمة عالية لضمان ظهوره فوق كل المحتوى */
+}
+
+/* الكارد الرئيسي المنبثق */
+.modal-card {
+  position: relative;
+  background-color: white;
+  width: 80%; /* عرض مرن */
+  max-w: 800px; /* أقصى عرض */
+  border-radius: 12px; /* حواف دائرية */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2); /* ظل ناعم */
+  overflow: hidden; /* لمنع المحتوى الداخلي من تغطية الحواف الدائرية */
+  padding: 0;
+}
+
+/* زر الغلق X */
+.close-button {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #888;
+  z-index: 1001; /* فوق محتوى الكارد */
+}
+
+/* تخطيط محتوى الكارد الداخلي (جزئين بجانب بعض) */
+.card-content {
+  display: flex;
+}
+
+/* الجزء الأيسر */
+.card-left {
+  flex: 1;
+  background-color: #eee9e0; /* لون بيج مطابق للمثال */
+  padding: 50px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* تنسيق العناوين والنصوص */
+.card-left h2 {
+  font-size: 22px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+.card-left p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* مكان الأيقونات الكبيرة والصغيرة */
+.icons-placeholder {
+  font-size: 60px;
+  margin-bottom: 20px;
+  color: #aaa;
+}
+.icons-list {
+  font-size: 20px;
+  display: flex;
+  gap: 15px;
+  color: #777;
+}
+
+/* الجزء الأيمن (النموذج) */
+.card-right {
+  flex: 1;
+  padding: 50px;
+}
+
+.card-right h3 {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+/* تنسيق حقول الإدخال لتشبه المثال */
+.form-group {
+  margin-bottom: 15px;
+}
+.form-group label {
+  display: block;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #888;
+  margin-bottom: 5px;
+}
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box; /* لضمان أن الحواف لا تزيد من عرض الحقل */
+}
+
+/* زر التأكيد */
+.submit-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+/* رابط تسجيل الدخول */
+.login-link {
+  font-size: 13px;
+  color: #777;
+  text-align: center;
+  margin-top: 20px;
+}
